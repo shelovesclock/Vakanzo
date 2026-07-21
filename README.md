@@ -65,7 +65,7 @@ you do not control.
 1. Clone the repository and install dependencies:
 
    ```bash
-   git clone https://github.com/shelovesclock/Vakanzo.git
+   git clone https://github.com/shilovpm/Vakanzo.git
    cd Vakanzo
    npm install
    ```
